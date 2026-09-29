@@ -24,6 +24,7 @@
       /gallery\.html$/.test(location.pathname)         ? 'gal.doc.title'
     : /case-chistetika\.html$/.test(location.pathname) ? 'cs.doc.title'
     : /case-souzm\.html$/.test(location.pathname)      ? 'sm.doc.title'
+    : /privacy\.html$/.test(location.pathname)         ? 'pv.doc.title'
     :                                                    'doc.title';
 
   /* things that need to react when the language is switched */

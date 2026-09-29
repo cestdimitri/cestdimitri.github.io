@@ -2364,6 +2364,7 @@ body.lb-open{ overflow:hidden; }
   gap:1rem; flex-wrap:wrap;
 }
 .to-top{ transition:color .25s var(--ease); }
+.footer-links{ display:flex; gap:1.25rem; }
 .to-top:hover{ color:var(--accent); }
 
 /* ── 12. RESPONSIVE ──────────────────────────────────────── */
