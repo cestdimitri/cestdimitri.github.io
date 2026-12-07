@@ -1,30 +1,24 @@
-# Dimitrii Andreenko — portfolio
+# Dmitrii Andreenko — graphic design
 
-Personal portfolio site. Editor and content designer based in Porto, Portugal.
-
-Static HTML, CSS and JavaScript. No framework, no build step, no dependencies.
+Portfolio of print and graphic work. Static HTML, CSS and JavaScript in one file. No framework, no build step.
 
 ## Files
 
-| File | Purpose |
+| Path | Purpose |
 | --- | --- |
-| `index.html` | All markup and page structure |
-| `styles.css` | Design system, layout, responsive rules, dark theme |
-| `i18n.js` | EN / RU translation dictionaries |
-| `main.js` | Language, theme, nav, filters, scroll behaviour |
+| `index.html` | The whole site: markup, styles, scripts, work list |
+| `img/c/` | Full images, shown in the viewer: `<id>-1.webp`, `<id>-2.webp`, … |
+| `img/t/` | Cropped covers for print works, used on the page |
+| `img/d/` | Pre-dithered fallbacks, shown until the live 2-bit filter runs |
+| `thumb.png` | Link preview image (1200 × 630) |
 
-## Editing
+## Adding a work
 
-**Text** — every translatable string lives in `i18n.js`, as matching keys under `en` and `ru`. Change a value in both objects and the page picks it up.
-
-**Colour and type** — the CSS custom properties at the top of `styles.css`. Dark theme overrides sit in the `[data-theme="dark"]` block directly below.
-
-**Projects** — each card is a `<li class="card">` in `index.html`. The `data-cat` attribute drives the filter buttons.
-
-## Running locally
-
-Open `index.html` in a browser. That's it.
+1. Put its images in `img/c/` as `<id>-1.webp`, `<id>-2.webp` (long side up to about 2600 px).
+2. Add one line to `GFX` or one entry to `PRINT` in the script in `index.html`. A print work also needs a cropped cover in `img/t/<id>.webp`.
+3. Add the image sizes to `SIZES` (and `TSIZE` for a print cover) in the same script.
+4. Optionally add `img/d/<id>.png`, a small dithered preview shown while the page loads.
 
 ## Deployment
 
-Hosted on GitHub Pages from the `main` branch.
+GitHub Pages from the `main` branch. Open `index.html` in a browser to preview locally.
